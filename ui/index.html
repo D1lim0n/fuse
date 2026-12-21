@@ -1,0 +1,105 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>FUSE</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app">
+
+  <div id="boot" class="boot">
+    <div class="boot-logo" id="bootLogo"></div>
+    <div class="boot-text">Загрузка FUSE…</div>
+  </div>
+
+  <section id="auth" class="auth" hidden>
+    <div class="auth-side">
+      <div class="auth-brand" id="authLogo"></div>
+      <h1>Читы для одиночных игр</h1>
+      <p class="muted">Лаунчер находит игры в Steam и в папке импорта, показывает их в одной библиотеке и подключает читы.</p>
+      <ul class="auth-points">
+        <li><span class="dot"></span>Аккаунт хранится только на этом устройстве</li>
+        <li><span class="dot"></span>Пароль защищён Argon2id, на сервер ничего не уходит</li>
+        <li><span class="dot"></span>Читы только для оффлайн-игры</li>
+      </ul>
+    </div>
+
+    <div class="auth-card">
+      <div class="seg" id="authTabs">
+        <button class="on" data-auth="login">Вход</button>
+        <button data-auth="register">Регистрация</button>
+      </div>
+
+      <form id="authForm" autocomplete="off" novalidate>
+        <label class="field">
+          <span>Логин</span>
+          <input id="fUser" type="text" maxlength="24" autocomplete="username" spellcheck="false" placeholder="nickname">
+        </label>
+        <label class="field">
+          <span>Пароль</span>
+          <div class="field-pass">
+            <input id="fPass" type="password" maxlength="128" autocomplete="current-password" placeholder="Минимум 8 символов">
+            <button type="button" class="eye" id="fEye" title="Показать пароль"></button>
+          </div>
+        </label>
+        <label class="field" id="fConfirmWrap" hidden>
+          <span>Повторите пароль</span>
+          <input id="fConfirm" type="password" maxlength="128" autocomplete="new-password">
+        </label>
+        <div class="form-error" id="authErr" hidden></div>
+        <button class="btn wide" id="authSubmit" type="submit">Войти</button>
+        <p class="hint" id="authHint">Нет аккаунта? Нажмите «Регистрация».</p>
+      </form>
+    </div>
+  </section>
+
+  <div id="shell" class="shell" hidden>
+    <aside class="side">
+      <div class="side-logo" id="sideLogo" data-tauri-drag-region></div>
+      <nav class="nav" id="nav">
+        <button data-page="home" class="on"><span class="ico" data-icon="home"></span><span>Главная</span></button>
+        <button data-page="library"><span class="ico" data-icon="library"></span><span>Библиотека</span></button>
+        <button data-page="settings"><span class="ico" data-icon="settings"></span><span>Настройки</span></button>
+      </nav>
+      <div class="side-foot">
+        <button class="side-user" id="sideUser" data-page="account">
+          <span class="ava" id="sideAva"></span>
+          <span class="side-nick" id="sideNick">—</span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar" data-tauri-drag-region>
+        <h1 id="pageTitle">Главная</h1>
+        <div class="topbar-fill" data-tauri-drag-region></div>
+        <div class="topsearch">
+          <span class="ts-ico" data-icon="search"></span>
+          <input id="globalSearch" placeholder="Поиск игры во всём каталоге" spellcheck="false" autocomplete="off">
+          <kbd>Ctrl K</kbd>
+          <div id="searchPop" class="searchpop" hidden></div>
+        </div>
+        <div class="winctl">
+          <button id="btnMin" title="Свернуть"></button>
+          <button id="btnMax" title="Развернуть"></button>
+          <button id="btnClose" title="Закрыть"></button>
+        </div>
+      </header>
+      <div class="view" id="view"></div>
+    </main>
+  </div>
+
+  <div id="modal" class="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button class="modal-x" data-close title="Закрыть">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <div id="toasts" class="toasts"></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

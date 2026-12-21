@@ -1,0 +1,982 @@
+Grand Theft Auto V|Экшен,Открытый мир|3240220
+Grand Theft Auto IV|Экшен,Открытый мир|12210
+GTA San Andreas|Экшен,Открытый мир|12120
+Red Dead Redemption 2|Экшен,Открытый мир|1174180
+Cyberpunk 2077|Экшен,RPG,Открытый мир|1091500
+The Witcher 3: Wild Hunt|RPG,Открытый мир|292030
+God of War|Экшен,Приключения|1593500
+God of War Ragnarök|Экшен,Приключения|2322010
+Horizon Zero Dawn|Экшен,RPG|2561580
+Horizon Forbidden West|Экшен,RPG|2420110
+Assassin's Creed Valhalla|Экшен,RPG,Открытый мир|2208920
+Assassin's Creed Odyssey|Экшен,RPG,Открытый мир|812140
+Assassin's Creed Origins|Экшен,RPG|582160
+Assassin's Creed IV Black Flag|Экшен,Приключения|242050
+Assassin's Creed Unity|Экшен,Стелс|289650
+Assassin's Creed Mirage|Экшен,Стелс|3035570
+Batman: Arkham Knight|Экшен,Открытый мир|208650
+Batman: Arkham City|Экшен,Стелс|200260
+Marvel's Spider-Man Remastered|Экшен,Открытый мир|1817070
+Marvel's Spider-Man: Miles Morales|Экшен,Открытый мир|1817190
+Uncharted 4: A Thief's End|Экшен,Приключения|1659420
+The Last of Us Part I|Экшен,Приключения,Выживание|1888930
+Detroit: Become Human|Приключения,Визуальная новелла|1222140
+Death Stranding|Приключения,Открытый мир|1850570
+Control|Экшен,Фантастика|3669870
+Alan Wake 2|Хоррор,Детектив|0
+Alan Wake|Хоррор,Экшен|108710
+Quantum Break|Экшен,Фантастика|474960
+Days Gone|Экшен,Выживание,Зомби|1259420
+Ghost of Tsushima|Экшен,Открытый мир|2215430
+Sekiro: Shadows Die Twice|Экшен,Приключения|814380
+Elden Ring|RPG,Открытый мир|1245620
+Dark Souls III|RPG,Экшен|374320
+Dark Souls: Remastered|RPG,Экшен|570940
+Dark Souls II|RPG,Экшен|236430
+Nioh 2|RPG,Экшен|1325200
+Lies of P|RPG,Экшен|1627720
+Armored Core VI|Экшен,Фантастика|1888160
+Devil May Cry 5|Экшен,Слэшер|601150
+Metal Gear Solid V|Экшен,Стелс|311340
+Mafia: Definitive Edition|Экшен,Открытый мир|1030840
+Mafia II|Экшен,Открытый мир|50130
+Sleeping Dogs|Экшен,Открытый мир|202170
+Just Cause 3|Экшен,Открытый мир|225540
+Just Cause 4|Экшен,Открытый мир|517630
+Saints Row IV|Экшен,Открытый мир|206420
+Watch Dogs 2|Экшен,Стелс|447040
+Watch Dogs: Legion|Экшен,Стелс|2239550
+Tomb Raider (2013)|Приключения,Экшен|8000
+Rise of the Tomb Raider|Приключения,Экшен|391220
+Shadow of the Tomb Raider|Приключения,Экшен|750920
+Hitman 3|Стелс,Экшен|1829591
+Dishonored|Стелс,Экшен|205100
+Dishonored 2|Стелс,Экшен|403640
+Deathloop|Экшен,Шутер|1252330
+Prey|Шутер,Фантастика|480490
+Far Cry 3|Шутер,Открытый мир|220240
+Far Cry 4|Шутер,Открытый мир|298110
+Far Cry 5|Шутер,Открытый мир|552520
+Far Cry 6|Шутер,Открытый мир|2369390
+Far Cry Primal|Экшен,Открытый мир|371660
+Crysis 3|Шутер,Фантастика|2096610
+Dying Light|Экшен,Выживание,Зомби|239140
+Dying Light 2|Экшен,Выживание,Зомби|534380
+Dead Island 2|Экшен,Выживание,Зомби|934700
+Sniper Elite 5|Шутер,Стелс|1029690
+Max Payne 3|Шутер,Экшен|204100
+Hotline Miami|Экшен,Инди,Аркада|219150
+Hotline Miami 2|Экшен,Инди,Аркада|274170
+Katana ZERO|Экшен,Инди,Платформер|460950
+Hades|Рогалик,Экшен,Инди|1145360
+Hades II|Рогалик,Экшен,Инди|1145350
+Dead Cells|Рогалик,Метроидвания,Инди|588650
+Celeste|Платформер,Инди|504230
+Hollow Knight|Метроидвания,Платформер,Инди|367520
+Ori and the Blind Forest|Метроидвания,Платформер|261570
+Ori and the Will of the Wisps|Метроидвания,Платформер|1057090
+Cuphead|Платформер,Инди,Аркада|268910
+Blasphemous|Метроидвания,Инди|774361
+Bloodstained: Ritual of the Night|Метроидвания,Инди|692850
+The Elder Scrolls V: Skyrim|RPG,Открытый мир|611670
+The Elder Scrolls IV: Oblivion|RPG,Открытый мир|2623190
+The Elder Scrolls III: Morrowind|RPG|22320
+Fallout 3|RPG,Постапокалипсис|22300
+Fallout 4|RPG,Постапокалипсис,Открытый мир|377160
+Fallout: New Vegas|RPG,Постапокалипсис|22380
+Baldur's Gate 3|RPG,Пошаговая|1086940
+Divinity: Original Sin 2|RPG,Пошаговая|435150
+Pillars of Eternity|RPG,Пошаговая|291650
+Disco Elysium|RPG,Детектив,Визуальная новелла|632470
+Kingdom Come: Deliverance|RPG,Открытый мир|379430
+Kingdom Come: Deliverance II|RPG,Открытый мир|1771300
+Dragon Age: Origins|RPG,Пошаговая|47810
+Dragon Age: Inquisition|RPG,Открытый мир|1222690
+Mass Effect Legendary Edition|RPG,Фантастика|1328670
+Mass Effect: Andromeda|RPG,Фантастика|1238000
+Starfield|RPG,Фантастика,Открытый мир|1716740
+The Outer Worlds|RPG,Фантастика|1449110
+Monster Hunter: World|RPG,Экшен|582010
+Monster Hunter Rise|RPG,Экшен|1446780
+Persona 5 Royal|RPG,Аниме,Пошаговая|1687950
+Persona 4 Golden|RPG,Аниме,Пошаговая|1113000
+Persona 3 Reload|RPG,Аниме,Пошаговая|2161700
+Final Fantasy VII Remake|RPG,Аниме|1462040
+Final Fantasy XV|RPG,Аниме|637650
+Final Fantasy XVI|RPG,Экшен|2515020
+NieR: Automata|RPG,Аниме,Экшен|524220
+NieR Replicant|RPG,Аниме,Экшен|1113560
+Yakuza 0|Экшен,RPG,Аниме|2988580
+Yakuza: Like a Dragon|RPG,Аниме,Пошаговая|1235140
+Like a Dragon: Infinite Wealth|RPG,Аниме,Пошаговая|2072450
+Dragon's Dogma 2|RPG,Открытый мир|2054970
+Diablo III|RPG,Экшен|0
+Grim Dawn|RPG,Экшен|219990
+Titan Quest|RPG,Экшен|1154030
+Torchlight II|RPG,Экшен|200710
+Undertale|RPG,Инди|391540
+DELTARUNE|RPG,Инди|1671210
+GreedFall|RPG,Открытый мир|606880
+Vampyr|RPG,Экшен|427290
+ELEX|RPG,Открытый мир|411300
+Sid Meier's Civilization VI|Стратегия,Пошаговая|289070
+Sid Meier's Civilization V|Стратегия,Пошаговая|8930
+Age of Empires II: Definitive Edition|Стратегия,Историческая|813780
+Age of Empires IV|Стратегия,Историческая|1466860
+Age of History II|Стратегия,Пошаговая|603850
+Age of History 3|Стратегия,Пошаговая|2772750
+Hearts of Iron IV|Стратегия,Историческая|394360
+Europa Universalis IV|Стратегия,Историческая|236850
+Crusader Kings III|Стратегия,Пошаговая|1158310
+Stellaris|Стратегия,Фантастика|281990
+Victoria 3|Стратегия,Менеджмент|529340
+Total War: Rome II|Стратегия,Тактика|214950
+Total War: Warhammer III|Стратегия,Фэнтези,Тактика|1142710
+Total War: Three Kingdoms|Стратегия,Тактика|779340
+Total War: Shogun 2|Стратегия,Тактика|34330
+XCOM 2|Стратегия,Пошаговая,Тактика|268500
+XCOM: Enemy Unknown|Стратегия,Пошаговая,Тактика|200510
+Frostpunk|Стратегия,Менеджмент,Выживание|323190
+Frostpunk 2|Стратегия,Менеджмент,Выживание|1601580
+Anno 1800|Стратегия,Градостроительство|916440
+Cities: Skylines|Градостроительство,Менеджмент|255710
+Cities: Skylines II|Градостроительство,Менеджмент|949230
+Stronghold Crusader HD|Стратегия,Градостроительство|40970
+Age of Mythology: Retold|Стратегия,Мифология|1934680
+Command & Conquer Remastered|Стратегия,Фантастика|1213210
+StarCraft II|Стратегия,Фантастика|0
+Northgard|Стратегия,Рогалик|4487060
+They Are Billions|Стратегия,Выживание,Зомби|644930
+RimWorld|Стратегия,Менеджмент,Выживание|294100
+Factorio|Стратегия,Менеджмент,Песочница|427520
+Dyson Sphere Program|Стратегия,Менеджмент,Фантастика|1366540
+Oxygen Not Included|Менеджмент,Выживание|457140
+Surviving Mars|Менеджмент,Фантастика|3215050
+Planet Coaster|Менеджмент,Градостроительство|493340
+Two Point Hospital|Менеджмент|535930
+Two Point Campus|Менеджмент|1649080
+Jurassic World Evolution 2|Менеджмент|1244460
+Tropico 6|Менеджмент,Градостроительство|492720
+Manor Lords|Стратегия,Градостроительство|1363080
+Banished|Градостроительство,Выживание|242920
+Timberborn|Градостроительство,Менеджмент|1062090
+Against the Storm|Стратегия,Рогалик,Градостроительство|1336490
+Endless Legend|Стратегия,Пошаговая,Фэнтези|289130
+Endless Space 2|Стратегия,Пошаговая,Фантастика|392110
+Sins of a Solar Empire II|Стратегия,Фантастика|1575940
+Company of Heroes 3|Стратегия,Тактика|1677280
+Men of War: Assault Squad 2|Стратегия,Тактика|244450
+Assetto Corsa|Гонки,Симулятор|244210
+Assetto Corsa Competizione|Гонки,Симулятор|805550
+Forza Horizon 4|Гонки,Открытый мир|1293830
+Forza Horizon 5|Гонки,Открытый мир|1551360
+Forza Motorsport|Гонки,Симулятор|2440510
+Need for Speed Heat|Гонки,Открытый мир|1222680
+Need for Speed Unbound|Гонки,Открытый мир|1846380
+Need for Speed: Most Wanted (2005)|Гонки,Открытый мир|1262560
+Need for Speed: Underground 2|Гонки,Открытый мир|0
+Need for Speed Payback|Гонки,Открытый мир|1262580
+DiRT Rally 2.0|Гонки,Симулятор|690790
+EA Sports WRC|Гонки,Симулятор|1849250
+F1 24|Гонки,Спорт|2488620
+MotoGP 24|Гонки,Спорт|2581700
+BeamNG.drive|Гонки,Симулятор,Песочница|284160
+Car Mechanic Simulator 2021|Симулятор|1190000
+Euro Truck Simulator 2|Симулятор,Гонки|227300
+American Truck Simulator|Симулятор,Гонки|270880
+Farming Simulator 22|Симулятор,Фермерство|1248130
+Farming Simulator 25|Симулятор,Фермерство|2300320
+Microsoft Flight Simulator|Симулятор|2537590
+X-Plane 12|Симулятор|2014780
+Train Sim World 4|Симулятор|2362300
+Project CARS 2|Гонки,Симулятор|860233
+GRID Legends|Гонки|1307710
+SnowRunner|Симулятор,Открытый мир|1465360
+MudRunner|Симулятор,Открытый мир|675010
+My Summer Car|Симулятор,Песочница|516750
+House Flipper|Симулятор|613100
+House Flipper 2|Симулятор|1190970
+PowerWash Simulator|Симулятор,Казуальная|1290000
+Supermarket Simulator|Симулятор,Менеджмент|2670630
+Internet Cafe Simulator 2|Симулятор|1563180
+Thief Simulator|Симулятор,Стелс|704850
+Thief Simulator 2|Симулятор,Стелс|1332720
+Gas Station Simulator|Симулятор|1149620
+PC Building Simulator 2|Симулятор|621060
+Cooking Simulator|Симулятор,Казуальная|641320
+Fishing Planet|Симулятор,Рыбалка|380600
+Russian Fishing 4|Симулятор,Рыбалка|766570
+Sniper Ghost Warrior Contracts 2|Шутер,Стелс|1338770
+Resident Evil 2|Хоррор,Выживание,Зомби|883710
+Resident Evil 3|Хоррор,Выживание,Зомби|952060
+Resident Evil 4|Хоррор,Экшен|2050650
+Resident Evil 7|Хоррор,Выживание|418370
+Resident Evil Village|Хоррор,Выживание|1196590
+Silent Hill 2 (Remake)|Хоррор,Выживание|2124490
+Dead Space (Remake)|Хоррор,Фантастика|1693980
+The Callisto Protocol|Хоррор,Фантастика|1544020
+Alien: Isolation|Хоррор,Стелс,Фантастика|214490
+Outlast|Хоррор,Выживание|238320
+Outlast 2|Хоррор,Выживание|414700
+Amnesia: The Dark Descent|Хоррор,Выживание|57300
+Amnesia: The Bunker|Хоррор,Выживание|1944430
+SOMA|Хоррор,Фантастика|282140
+Layers of Fear|Хоррор,Головоломка|1946700
+Phasmophobia|Хоррор,Детектив|739630
+Devour|Хоррор,Выживание|1274570
+The Forest|Выживание,Хоррор,Крафтинг|242760
+Sons of the Forest|Выживание,Крафтинг,Хоррор|1326470
+Green Hell|Выживание,Крафтинг|815370
+Raft|Выживание,Крафтинг|648800
+Valheim|Выживание,Крафтинг|892970
+The Long Dark|Выживание|305620
+Project Zomboid|Выживание,Зомби,Песочница|108600
+7 Days to Die|Выживание,Зомби,Крафтинг|251570
+State of Decay 2|Выживание,Зомби|495420
+SCUM|Выживание,Зомби|513710
+Grounded|Выживание,Крафтинг|962130
+Palworld|Выживание,Крафтинг,Открытый мир|1623730
+ARK: Survival Evolved|Выживание,Крафтинг|346110
+ARK: Survival Ascended|Выживание,Крафтинг|2399830
+Conan Exiles|Выживание,Крафтинг|440900
+Enshrouded|Выживание,Крафтинг|1203620
+V Rising|Выживание,Крафтинг,Фэнтези|1604030
+Don't Starve|Выживание,Крафтинг,Инди|219740
+Subnautica|Выживание,Открытый мир,Фантастика|264710
+Subnautica: Below Zero|Выживание,Открытый мир,Фантастика|848450
+No Man's Sky|Выживание,Открытый мир,Фантастика|275850
+Astroneer|Выживание,Песочница,Фантастика|361420
+Satisfactory|Симулятор,Песочница,Менеджмент|526870
+Terraria|Песочница,Крафтинг,Инди|105600
+Minecraft|Песочница,Крафтинг|1672970
+Stardew Valley|Симулятор,Фермерство,Инди|413150
+Graveyard Keeper|Симулятор,Менеджмент,Инди|599140
+My Time at Portia|Симулятор,Фермерство|666140
+Coral Island|Симулятор,Фермерство|1158160
+Slime Rancher 2|Симулятор,Инди|1657630
+Dave the Diver|Инди,Симулятор,Рогалик|1868140
+Cult of the Lamb|Рогалик,Менеджмент,Инди|1313140
+The Binding of Isaac: Rebirth|Рогалик,Инди|250900
+Enter the Gungeon|Рогалик,Шутер,Инди|311690
+Risk of Rain 2|Рогалик,Шутер|632360
+Vampire Survivors|Рогалик,Аркада,Инди|1794680
+Brotato|Рогалик,Аркада,Инди|1942280
+Balatro|Карточная,Рогалик,Инди|2379780
+Slay the Spire|Карточная,Рогалик|646570
+Inscryption|Карточная,Хоррор,Инди|1092790
+Darkest Dungeon|Рогалик,Пошаговая,Инди|262060
+Darkest Dungeon II|Рогалик,Пошаговая|1940340
+Loop Hero|Рогалик,Инди,Стратегия|1282730
+Portal 2|Головоломка,Фантастика|620
+Portal|Головоломка,Фантастика|400
+Half-Life 2|Шутер,Фантастика|220
+Black Mesa|Шутер,Фантастика|362890
+The Talos Principle 2|Головоломка,Фантастика|835960
+Superliminal|Головоломка,Инди|1049410
+The Witness|Головоломка,Инди|210970
+Outer Wilds|Приключения,Детектив,Фантастика|753640
+Return of the Obra Dinn|Детектив,Головоломка,Инди|653530
+It Takes Two|Приключения,Кооператив,Платформер|1426210
+A Way Out|Приключения,Кооператив|1222700
+Little Nightmares II|Хоррор,Платформер,Инди|860510
+Inside|Платформер,Головоломка,Инди|304430
+Limbo|Платформер,Головоломка,Инди|48000
+Unravel|Платформер,Инди|1225560
+Stray|Приключения,Инди|1332010
+Journey|Приключения,Инди|638230
+GRIS|Платформер,Инди|683320
+Spiritfarer|Менеджмент,Инди|972660
+Mortal Kombat 1|Файтинг|1971870
+Mortal Kombat 11|Файтинг|976310
+Tekken 8|Файтинг|1778820
+Street Fighter 6|Файтинг|1364780
+Injustice 2|Файтинг|627270
+Dragon Ball FighterZ|Файтинг,Аниме|678950
+Guilty Gear Strive|Файтинг,Аниме|1384160
+Naruto Shippuden: Ultimate Ninja Storm 4|Файтинг,Аниме|349040
+Being a DIK|Интим,18+,Визуальная новелла,Симулятор свиданий|1126320
+Summertime Saga|Интим,18+,Визуальная новелла,Симулятор свиданий|0
+Milfy City|Интим,18+,Визуальная новелла,Симулятор свиданий|2544090
+Acting Lessons|Интим,18+,Визуальная новелла,Симулятор свиданий|1045520
+Leap of Faith|Интим,18+,Визуальная новелла,Симулятор свиданий|1768640
+Treasure of Nadia|Интим,18+,Приключения,Симулятор свиданий|1737100
+Lust Epidemic|Интим,18+,Приключения,Симулятор свиданий|1008020
+FreshWomen - Season 3|Интим,18+,Визуальная новелла,Симулятор свиданий|4005870
+College Kings|Интим,18+,Визуальная новелла,Симулятор свиданий|1463120
+Our Red String|Интим,18+,Визуальная новелла,Симулятор свиданий|3669040
+Bongo Waifu|Интим,18+,Аниме,Казуальная,Визуальная новелла|3861430
+Grand Theft Auto: San Andreas|Экшен,Открытый мир|1547000
+Tomb Raider|Приключения,Экшен|203160
+Hitman World of Assassination|Стелс,Экшен|1659040
+Hogwarts Legacy|RPG,Открытый мир|990080
+Black Myth: Wukong|Экшен,RPG|2358720
+Hollow Knight: Silksong|Метроидвания,Платформер,Инди|1030300
+Elden Ring: Shadow of the Erdtree|RPG,Открытый мир|2778580
+Lethal Company|Хоррор,Кооператив,Инди|1966720
+The Texas Chain Saw Massacre|Хоррор,Кооператив|1433140
+Dead by Daylight|Хоррор,Кооператив|381210
+Content Warning|Хоррор,Кооператив,Инди|2881650
+Buckshot Roulette|Хоррор,Инди|2835570
+Chained Together|Кооператив,Платформер,Инди|2567870
+Only Up!|Платформер,Инди|2842590
+Getting Over It with Bennett Foddy|Платформер,Инди|240720
+A Difficult Game About Climbing|Платформер,Инди|2497920
+Jump King|Платформер,Инди|1061090
+Garry's Mod|Песочница,Инди|4000
+Counter-Strike 2|Шутер|730
+Team Fortress 2|Шутер|440
+Left 4 Dead 2|Шутер,Кооператив,Зомби|550
+Half-Life|Шутер,Фантастика|70
+Half-Life: Alyx|Шутер,Фантастика|546560
+The Stanley Parable: Ultra Deluxe|Приключения,Инди|1703340
+The Talos Principle|Головоломка,Фантастика|257510
+Baba Is You|Головоломка,Инди|736260
+Patrick's Parabox|Головоломка,Инди|1260520
+Monument Valley|Головоломка,Инди|1927720
+Unpacking|Головоломка,Инди|1135690
+A Little to the Left|Головоломка,Инди|1629520
+Dorfromantik|Головоломка,Инди|1455840
+Islanders|Градостроительство,Инди|1046030
+Townscaper|Песочница,Инди|1291340
+Tiny Glade|Песочница,Инди|2198150
+Total War: Pharaoh|Стратегия,Историческая|1937780
+Total War: Attila|Стратегия,Историческая|325610
+Imperator: Rome|Стратегия,Историческая|859580
+Sid Meier's Civilization VII|Стратегия,Пошаговая|1295660
+Humankind|Стратегия,Пошаговая|1124300
+Old World|Стратегия,Пошаговая|597180
+Millennia|Стратегия,Пошаговая|1268590
+Age of Empires III: Definitive Edition|Стратегия,Историческая|933110
+Steel Division 2|Стратегия,Тактика|919640
+Wargame: Red Dragon|Стратегия,Тактика|251060
+XCOM: Chimera Squad|Стратегия,Пошаговая|882100
+Phoenix Point|Стратегия,Пошаговая,Тактика|839770
+Battletech|Стратегия,Пошаговая,Тактика|637090
+Into the Breach|Стратегия,Пошаговая,Инди|590380
+Faster Than Light|Стратегия,Рогалик,Инди|212680
+Monster Train|Карточная,Рогалик|1102190
+Griftlands|Карточная,Рогалик|601840
+Cultist Simulator|Карточная,Инди|718670
+Stacklands|Карточная,Инди|1948280
+Prison Architect|Менеджмент,Стратегия|233450
+Shapez 2|Головоломка,Менеджмент,Инди|2162800
+Captain of Industry|Менеджмент,Стратегия|1594320
+Workers & Resources: Soviet Republic|Менеджмент,Градостроительство|784150
+Anno 1404|Стратегия,Градостроительство|1281630
+Two Point Museum|Менеджмент|2185060
+Planet Coaster 2|Менеджмент,Градостроительство|2688950
+Planet Zoo|Менеджмент|703080
+Parkitect|Менеджмент,Градостроительство|453090
+Zoo Tycoon|Менеджмент|613880
+Surviving the Aftermath|Менеджмент,Выживание|684450
+Foundation|Градостроительство,Менеджмент|690830
+Kingdoms Reborn|Градостроительство,Менеджмент|1307890
+Homeworld 3|Стратегия,Фантастика|1840080
+Battlefleet Gothic: Armada 2|Стратегия,Фантастика|573100
+Nebulous: Fleet Command|Стратегия,Фантастика|887570
+Barotrauma|Выживание,Кооператив,Фантастика|602960
+Deep Rock Galactic|Шутер,Кооператив|548430
+Helldivers 2|Шутер,Кооператив,Фантастика|553850
+Risk of Rain Returns|Рогалик,Шутер,Инди|1337520
+Skul: The Hero Slayer|Рогалик,Экшен,Инди|1147560
+Rogue Legacy 2|Рогалик,Платформер,Инди|1253920
+Nuclear Throne|Рогалик,Шутер,Инди|242680
+Noita|Рогалик,Песочница,Инди|881100
+Halls of Torment|Рогалик,Аркада,Инди|2218750
+20 Minutes Till Dawn|Рогалик,Аркада,Инди|1966900
+Slay the Princess|Визуальная новелла,Хоррор,Инди|1989270
+The Case of the Golden Idol|Детектив,Головоломка,Инди|1677770
+Her Story|Детектив,Инди|368370
+Papers, Please|Симулятор,Инди|239030
+Pentiment|RPG,Детектив,Историческая|1205520
+Paradise Killer|Детектив,Приключения,Инди|1160220
+Danganronpa: Trigger Happy Havoc|Визуальная новелла,Детектив,Аниме|413410
+Danganronpa 2: Goodbye Despair|Визуальная новелла,Детектив,Аниме|413420
+Danganronpa V3: Killing Harmony|Визуальная новелла,Детектив,Аниме|567640
+Zero Escape: The Nonary Games|Визуальная новелла,Детектив,Аниме|477740
+Steins;Gate|Визуальная новелла,Аниме|412830
+Steins;Gate 0|Визуальная новелла,Аниме|825630
+Clannad|Визуальная новелла,Аниме|324160
+Katawa Shoujo|Визуальная новелла,Аниме|3068300
+VA-11 HALL-A|Визуальная новелла,Аниме,Инди|447530
+Coffee Talk|Визуальная новелла,Инди|914800
+Ace Attorney Trilogy|Визуальная новелла,Детектив,Аниме|787480
+The Great Ace Attorney Chronicles|Визуальная новелла,Детектив,Аниме|1158850
+AI: The Somnium Files|Визуальная новелла,Детектив,Аниме|948740
+13 Sentinels: Aegis Rim|Визуальная новелла,Аниме,Стратегия|0
+Shin Megami Tensei III Nocturne HD Remaster|RPG,Аниме,Пошаговая|1413480
+Shin Megami Tensei V: Vengeance|RPG,Аниме,Пошаговая|1875830
+Metaphor: ReFantazio|RPG,Аниме,Пошаговая|2679460
+Final Fantasy VII Rebirth|RPG,Аниме|2909400
+Final Fantasy X/X-2 HD Remaster|RPG,Аниме|359870
+Final Fantasy IX|RPG,Аниме|377840
+Final Fantasy VIII Remastered|RPG,Аниме|1026680
+Chrono Trigger|RPG,Аниме|613830
+Octopath Traveler II|RPG,Аниме,Пошаговая|1971650
+Bravely Default II|RPG,Аниме,Пошаговая|1446650
+Tales of Arise|RPG,Аниме,Экшен|740130
+Tales of Berseria|RPG,Аниме,Экшен|429660
+Scarlet Nexus|RPG,Аниме,Экшен|775500
+Code Vein|RPG,Аниме,Экшен|678960
+God Eater 3|RPG,Аниме,Экшен|899440
+Sword Art Online: Alicization Lycoris|RPG,Аниме,Экшен|1009290
+Dragon Ball Z: Kakarot|RPG,Аниме,Экшен|851850
+BlazBlue: Central Fiction|Файтинг,Аниме|586140
+Under Night In-Birth II Sys:Celes|Файтинг,Аниме|2076010
+Melty Blood: Type Lumina|Файтинг,Аниме|1372280
+One Piece: Pirate Warriors 4|Экшен,Аниме|1089090
+My Hero One's Justice 2|Файтинг,Аниме|1058450
+Genshin Impact|RPG,Аниме,Открытый мир|0
+Honkai: Star Rail|RPG,Аниме,Пошаговая|0
+Wuthering Waves|RPG,Аниме,Открытый мир|3513350
+Tower of Fantasy|RPG,Аниме,Открытый мир|2064650
+Blue Archive|RPG,Аниме|3557620
+Azur Lane|Экшен,Аниме|1150080
+Arknights|Стратегия,Аниме|4732690
+Yakuza Kiwami|Экшен,RPG,Аниме|3717330
+Yakuza Kiwami 2|Экшен,RPG,Аниме|3717340
+Yakuza 6: The Song of Life|Экшен,RPG,Аниме|1388590
+Like a Dragon Gaiden: The Man Who Erased His Name|Экшен,RPG,Аниме|2375550
+Judgment|Экшен,Детектив,Аниме|2058180
+Lost Judgment|Экшен,Детектив,Аниме|2058190
+Shenmue III|Приключения,Открытый мир|878670
+Sleeping Dogs: Definitive Edition|Экшен,Открытый мир|307690
+Saints Row: The Third Remastered|Экшен,Открытый мир|978300
+Mafia II: Definitive Edition|Экшен,Открытый мир|1030830
+Mafia III: Definitive Edition|Экшен,Открытый мир|360430
+Scarface: The World Is Yours|Экшен,Открытый мир|0
+The Godfather|Экшен,Открытый мир|5667100
+L.A. Noire|Детектив,Открытый мир|110800
+Bully: Scholarship Edition|Экшен,Открытый мир|12200
+Max Payne|Шутер,Экшен|12140
+Max Payne 2: The Fall of Max Payne|Шутер,Экшен|12150
+Total Overdose|Экшен|0
+Stranglehold|Шутер,Экшен|3861500
+Just Cause 2|Экшен,Открытый мир|8190
+Watch Dogs|Экшен,Стелс|243470
+Far Cry 2|Шутер,Открытый мир|19900
+Crysis|Шутер,Фантастика|1715130
+Crysis 2|Шутер,Фантастика|2096600
+Metro 2033 Redux|Шутер,Постапокалипсис|286690
+Metro: Last Light Redux|Шутер,Постапокалипсис|287390
+Metro Exodus|Шутер,Постапокалипсис|412020
+S.T.A.L.K.E.R.: Shadow of Chernobyl|Шутер,Постапокалипсис|2427410
+S.T.A.L.K.E.R.: Call of Pripyat|Шутер,Постапокалипсис|2427430
+S.T.A.L.K.E.R. 2: Heart of Chornobyl|Шутер,Постапокалипсис|1643320
+Wolfenstein: The New Order|Шутер|201810
+Wolfenstein II: The New Colossus|Шутер|612880
+Wolfenstein: Youngblood|Шутер,Кооператив|1056960
+DOOM|Шутер,Фантастика|379720
+DOOM Eternal|Шутер,Фантастика|782330
+DOOM: The Dark Ages|Шутер,Фэнтези|3017860
+Quake Champions|Шутер|611500
+QUAKE II RTX|Шутер|1089130
+Titanfall 2|Шутер,Фантастика|1237970
+Apex Legends|Шутер,Королевская битва|1172470
+Halo: The Master Chief Collection|Шутер,Фантастика|976730
+Halo Infinite|Шутер,Фантастика|1240440
+Gears 5|Шутер,Экшен|1097840
+Gears of War: Ultimate Edition|Шутер,Экшен|0
+Destiny 2|Шутер,RPG|1085660
+Borderlands 3|Шутер,RPG,Лут-шутер|397540
+Borderlands 2|Шутер,RPG,Лут-шутер|49520
+Tiny Tina's Wonderlands|Шутер,RPG,Лут-шутер|1286680
+Dragon Age II|RPG,Экшен|1238040
+Dragon Age: The Veilguard|RPG,Экшен|1845910
+The Elder Scrolls V: Skyrim Special Edition|RPG,Открытый мир|489830
+The Elder Scrolls Online|RPG,MMO|306130
+Fallout 76|RPG,Постапокалипсис,MMO|1151340
+The Witcher 2: Assassins of Kings|RPG,Экшен|20920
+The Witcher: Enhanced Edition|RPG,Экшен|20900
+Thronebreaker: The Witcher Tales|RPG,Карточная|973760
+Divinity: Original Sin - Enhanced Edition|RPG,Пошаговая|373420
+Pillars of Eternity II: Deadfire|RPG,Пошаговая|560130
+Tyranny|RPG,Пошаговая|362960
+Wasteland 3|RPG,Пошаговая,Постапокалипсис|719040
+Pathfinder: Wrath of the Righteous|RPG,Пошаговая|1184370
+Solasta: Crown of the Magister|RPG,Пошаговая|1096530
+Baldur's Gate II: Enhanced Edition|RPG,Пошаговая|257350
+Neverwinter Nights: Enhanced Edition|RPG,Пошаговая|704450
+Planescape: Torment: Enhanced Edition|RPG,Пошаговая|466300
+Torment: Tides of Numenera|RPG,Пошаговая|272270
+ELEX II|RPG,Открытый мир|900040
+Risen 3: Titan Lords|RPG,Открытый мир|249230
+Gothic 3|RPG,Открытый мир|39500
+ArcaniA: Gothic 4|RPG,Открытый мир|0
+Two Worlds II|RPG,Открытый мир|7520
+Kingdoms of Amalur: Re-Reckoning|RPG,Открытый мир|1041720
+Dragon's Dogma: Dark Arisen|RPG,Открытый мир|367500
+Monster Hunter Wilds|RPG,Экшен|2246340
+Wo Long: Fallen Dynasty|RPG,Экшен|1448440
+Dark Souls II: Scholar of the First Sin|RPG,Экшен|335300
+Demon's Souls|RPG,Экшен|0
+Bloodborne|RPG,Экшен|0
+Salt and Sanctuary|Метроидвания,RPG,Инди|283640
+Blasphemous 2|Метроидвания,Инди|2114740
+Ender Lilies: Quietus of the Knights|Метроидвания,Аниме,Инди|1369630
+Ender Magnolia: Bloom in the Mist|Метроидвания,Аниме,Инди|2725260
+Nine Sols|Метроидвания,Аниме,Инди|1809540
+Axiom Verge|Метроидвания,Инди|332200
+Super Metroid|Метроидвания|0
+Castlevania: Symphony of the Night|Метроидвания,Экшен|0
+Dead Cells: Return to Castlevania|Рогалик,Метроидвания|2101430
+Metroid Dread|Метроидвания,Экшен|0
+Rayman Legends|Платформер,Аркада|242550
+Rayman Origins|Платформер,Аркада|207490
+Little Nightmares|Хоррор,Платформер,Инди|424840
+Planet of Lana|Платформер,Инди|1608230
+Bramble: The Mountain King|Хоррор,Приключения,Инди|1623940
+Hollowbody|Хоррор,Инди|2123640
+Signalis|Хоррор,Инди|1262350
+Crow Country|Хоррор,Инди|1996010
+Amnesia: Rebirth|Хоррор,Выживание|999220
+Layers of Fear 2|Хоррор,Головоломка|1029890
+The Outlast Trials|Хоррор,Кооператив|1304930
+Visage|Хоррор,Выживание|594330
+Mortuary Assistant|Хоррор,Инди|1295920
+Devotion|Хоррор,Инди|718590
+Detention|Хоррор,Инди|555220
+Silent Hill 3|Хоррор,Выживание|0
+Resident Evil|Хоррор,Выживание|304240
+Resident Evil 5|Хоррор,Экшен|21690
+Resident Evil 6|Хоррор,Экшен|221040
+Resident Evil Revelations 2|Хоррор,Экшен|287290
+Dead Space 2|Хоррор,Фантастика|47780
+Dead Space 3|Хоррор,Фантастика|1238060
+The Evil Within|Хоррор,Экшен|268050
+The Evil Within 2|Хоррор,Экшен|601430
+Aliens: Dark Descent|Стратегия,Хоррор,Тактика|1150440
+GTFO|Шутер,Кооператив,Хоррор|493520
+Dead Island: Definitive Edition|Экшен,Выживание,Зомби|383150
+World War Z: Aftermath|Шутер,Зомби|699130
+Back 4 Blood|Шутер,Зомби,Кооператив|924970
+Zombie Army 4: Dead War|Шутер,Зомби|694280
+Killing Floor 2|Шутер,Зомби|232090
+Vintage Story|Выживание,Крафтинг,Инди|0
+Don't Starve Together|Выживание,Крафтинг,Кооператив|322330
+Oxygen Not Included: Spaced Out|Менеджмент,Выживание|1452490
+Empyrion: Galactic Survival|Выживание,Песочница,Фантастика|383120
+Space Engineers|Песочница,Крафтинг,Фантастика|244850
+From the Depths|Песочница,Стратегия,Инди|268650
+Scrap Mechanic|Песочница,Крафтинг|387990
+Trailmakers|Песочница,Гонки|585420
+Besiege|Песочница,Головоломка,Инди|346010
+Kerbal Space Program|Симулятор,Песочница|220200
+Kerbal Space Program 2|Симулятор,Песочница|954850
+Stormworks: Build and Rescue|Симулятор,Песочница|573090
+Teardown|Песочница,Экшен,Инди|1167630
+ABZU|Приключения,Инди|384190
+Sable|Приключения,Открытый мир,Инди|757310
+A Short Hike|Приключения,Инди|1055540
+Eastshade|Приключения,Инди|715560
+Firewatch|Приключения,Детектив,Инди|383870
+What Remains of Edith Finch|Приключения,Инди|501300
+The Vanishing of Ethan Carter|Детектив,Приключения|258520
+Gone Home|Детектив,Инди|232430
+Dear Esther|Приключения,Инди|520720
+Everybody's Gone to the Rapture|Приключения,Инди|417880
+Beyond: Two Souls|Приключения,Визуальная новелла|960990
+Heavy Rain|Приключения,Детектив|960910
+Until Dawn|Хоррор,Приключения|2172010
+The Quarry|Хоррор,Приключения|1577120
+The Dark Pictures Anthology: Man of Medan|Хоррор,Приключения|939850
+The Dark Pictures Anthology: Little Hope|Хоррор,Приключения|1194630
+The Dark Pictures Anthology: House of Ashes|Хоррор,Приключения|1281590
+The Dark Pictures Anthology: The Devil in Me|Хоррор,Приключения|1567020
+Life is Strange|Приключения,Визуальная новелла|319630
+Life is Strange 2|Приключения,Визуальная новелла|532210
+Life is Strange: True Colors|Приключения,Визуальная новелла|936790
+Life is Strange: Double Exposure|Приключения,Визуальная новелла|1874000
+A Plague Tale: Innocence|Приключения,Стелс|752590
+A Plague Tale: Requiem|Приключения,Стелс|1182900
+Hellblade: Senua's Sacrifice|Экшен,Приключения|414340
+Hellblade II: Senua's Saga|Экшен,Приключения|2461850
+Split Fiction|Приключения,Кооператив,Платформер|2001120
+Brothers: A Tale of Two Sons|Приключения,Инди|225080
+Unravel Two|Платформер,Кооператив|1225570
+Overcooked! 2|Аркада,Кооператив,Инди|728880
+Moving Out 2|Аркада,Кооператив,Инди|1641700
+Human: Fall Flat|Платформер,Кооператив,Инди|477160
+Gang Beasts|Файтинг,Кооператив,Инди|285900
+Fall Guys|Аркада,Королевская битва|1097150
+Pummel Party|Аркада,Кооператив|880940
+Ultimate Chicken Horse|Аркада,Кооператив,Инди|386940
+Golf With Your Friends|Спорт,Кооператив,Инди|431240
+Rocket League|Спорт,Аркада|252950
+FIFA 23|Спорт|1811260
+EA Sports FC 24|Спорт|4080220
+EA Sports FC 25|Спорт|2669320
+eFootball 2024|Спорт|1665460
+NBA 2K24|Спорт|2338770
+WWE 2K24|Спорт|2315690
+UFC 5|Спорт|0
+Madden NFL 25|Спорт|2582560
+NHL 24|Спорт|0
+Football Manager 2024|Спорт,Менеджмент|2473420
+F1 23|Гонки,Спорт|2108330
+WRC|Гонки,Симулятор|621830
+DiRT 4|Гонки|421020
+Assetto Corsa EVO|Гонки,Симулятор|3058630
+rFactor 2|Гонки,Симулятор|365960
+Automobilista 2|Гонки,Симулятор|1066890
+Burnout Paradise Remastered|Гонки,Открытый мир|1238080
+The Crew 2|Гонки,Открытый мир|646910
+The Crew Motorfest|Гонки,Открытый мир|2698940
+Test Drive Unlimited Solar Crown|Гонки,Открытый мир|1249970
+Wreckfest|Гонки,Симулятор|228380
+Train Sim World 5|Симулятор|2967990
+The Sims 4|Симулятор|1222670
+Fields of Mistria|Симулятор,Фермерство,Инди|2142790
+My Time at Sandrock|Симулятор,Фермерство|1084600
+Rusty's Retirement|Симулятор,Инди|2666510
+Moonlighter|Рогалик,Симулятор,Инди|606150
+Slime Rancher|Симулятор,Инди|433340
+Animal Crossing: New Horizons|Симулятор|0
+Harvest Moon: Friends of Mineral Town|Симулятор,Фермерство|978780
+Story of Seasons: A Wonderful Life|Симулятор,Фермерство|2111170
+Sakuna: Of Rice and Ruin|Экшен,Симулятор,Аниме|1356670
+Rune Factory 4 Special|RPG,Симулятор,Аниме|1580240
+Atelier Ryza 3|RPG,Аниме,Крафтинг|3365050
+Tales of Graces f Remastered|RPG,Аниме,Экшен|2530980
+Eiyuden Chronicle: Hundred Heroes|RPG,Аниме,Пошаговая|1658280
+Sea of Stars|RPG,Инди,Пошаговая|1244090
+Chained Echoes|RPG,Инди,Пошаговая|1229240
+CrossCode|RPG,Инди,Экшен|368340
+Eastward|RPG,Инди,Приключения|977880
+Omori|RPG,Хоррор,Инди|1150690
+Lisa: The Painful|RPG,Инди|335670
+Fear & Hunger|RPG,Хоррор,Инди|1002300
+Doki Doki Literature Club Plus|Визуальная новелла,Хоррор,Аниме|1388880
+Needy Streamer Overload|Визуальная новелла,Аниме,Инди|3215170
+Milk outside a bag of milk outside a bag of milk|Визуальная новелла,Инди|1604000
+Superhot|Шутер,Головоломка,Инди|322500
+Superhot: Mind Control Delete|Шутер,Головоломка,Инди|690040
+Ghostrunner|Экшен,Платформер,Фантастика|1139900
+Ghostrunner 2|Экшен,Платформер,Фантастика|2144740
+Severed Steel|Шутер,Паркур,Инди|1227690
+Neon White|Шутер,Платформер,Инди|1533420
+Ultrakill|Шутер,Инди|1229490
+Dusk|Шутер,Инди|519860
+Amid Evil|Шутер,Фэнтези,Инди|673130
+Prodeus|Шутер,Инди|964800
+CULTIC|Шутер,Инди|1684930
+Trepang2|Шутер,Инди|1164940
+Selaco|Шутер,Инди|1592280
+Turbo Overkill|Шутер,Инди|1328350
+Postal 2|Шутер,Инди|223470
+Postal 4: No Regerts|Шутер,Инди|707030
+Serial Cleaner|Стелс,Аркада,Инди|522210
+Party Hard|Стелс,Аркада,Инди|356570
+Dishonored: Death of the Outsider|Стелс,Экшен|614570
+Thief|Стелс,Экшен|239160
+Styx: Master of Shadows|Стелс,Инди|242640
+Styx: Shards of Darkness|Стелс,Инди|355790
+Hitman 2|Стелс,Экшен|6850
+Hitman: Absolution|Стелс,Экшен|203140
+Aragami|Стелс,Инди|280160
+Mark of the Ninja|Стелс,Инди|214560
+Shadow Tactics: Blades of the Shogun|Стелс,Тактика|418240
+Desperados III|Стелс,Тактика|610370
+Commandos 3: HD Remaster|Стелс,Тактика|1469170
+Mimimi: Shadow Gambit|Стелс,Тактика|1545560
+Sniper Elite 4|Шутер,Стелс|312660
+Sniper: Ghost Warrior 3|Шутер,Стелс|368070
+Tom Clancy's Splinter Cell: Blacklist|Стелс,Экшен|235600
+Tom Clancy's Rainbow Six Siege|Шутер,Тактика|359550
+Tom Clancy's The Division 2|Шутер,RPG|2221490
+Ghost Recon Breakpoint|Шутер,Открытый мир|2231380
+Ghost Recon Wildlands|Шутер,Открытый мир|460930
+Metal Gear Solid V: The Phantom Pain|Экшен,Стелс|287700
+Metal Gear Solid: Master Collection Vol.1|Экшен,Стелс|2306740
+Metal Gear Rising: Revengeance|Экшен,Слэшер|235460
+Devil May Cry 4 Special Edition|Экшен,Слэшер|329050
+Devil May Cry HD Collection|Экшен,Слэшер|631510
+Bayonetta|Экшен,Слэшер|460790
+Astral Chain|Экшен,Аниме|0
+Vanquish|Шутер,Экшен|460810
+Binary Domain|Шутер,Экшен|203750
+Bulletstorm: Full Clip Edition|Шутер,Экшен|501590
+Serious Sam 4|Шутер,Экшен|257420
+Serious Sam: Siberian Mayhem|Шутер,Экшен|1792250
+Shadow Warrior 3|Шутер,Экшен|1036890
+Shadow Warrior 2|Шутер,RPG|324800
+Duke Nukem 3D: 20th Anniversary World Tour|Шутер|434050
+Ion Fury|Шутер,Инди|562860
+Warhammer 40,000: Darktide|Шутер,Кооператив|1361210
+Warhammer 40,000: Space Marine 2|Шутер,Экшен|2183900
+Warhammer 40,000: Rogue Trader|RPG,Пошаговая|2186680
+Warhammer 40,000: Mechanicus|Стратегия,Пошаговая|673880
+Warhammer: Vermintide 2|Экшен,Кооператив|552500
+Warhammer: Chaosbane|RPG,Экшен|774241
+Total War: Warhammer II|Стратегия,Фэнтези|594570
+Total War: Warhammer|Стратегия,Фэнтези|364360
+Middle-earth: Shadow of War|Экшен,RPG,Открытый мир|356190
+Middle-earth: Shadow of Mordor|Экшен,RPG,Открытый мир|241930
+The Lord of the Rings: Gollum|Приключения,Стелс|1265780
+The Lord of the Rings: Return to Moria|Выживание,Крафтинг,Кооператив|2933130
+Harry Potter: Quidditch Champions|Спорт,Аркада|2878600
+LEGO Harry Potter Collection|Приключения,Инди|2950340
+LEGO Star Wars: The Skywalker Saga|Приключения,Инди|920210
+LEGO Marvel Super Heroes|Приключения,Инди|249130
+LEGO Batman: The Videogame|Приключения,Инди|21000
+Star Wars Jedi: Fallen Order|Экшен,Приключения|1172380
+Star Wars Jedi: Survivor|Экшен,Приключения|1774580
+Star Wars: Squadrons|Симулятор,Фантастика|1222730
+Star Wars Battlefront II|Шутер,Фантастика|1237950
+Star Wars: The Old Republic|RPG,MMO|1286830
+Knights of the Old Republic|RPG|32370
+Knights of the Old Republic II|RPG|208580
+Marvel's Spider-Man 2|Экшен,Открытый мир|2651280
+Marvel's Guardians of the Galaxy|Экшен,Приключения|1088850
+Marvel's Avengers|Экшен,RPG|405310
+Marvel Rivals|Шутер,Кооператив|2767030
+Suicide Squad: Kill the Justice League|Экшен,Шутер|315210
+Batman: Arkham Asylum|Экшен,Стелс|35140
+Batman: Arkham Origins|Экшен,Стелс|209000
+Gotham Knights|Экшен,RPG|1496790
+Mortal Kombat X|Файтинг|307780
+Street Fighter V|Файтинг|310950
+Tekken 7|Файтинг|389730
+Soulcalibur VI|Файтинг|544750
+Dead or Alive 6|Файтинг,Аниме|4144680
+The King of Fighters XV|Файтинг,Аниме|1498570
+Skullgirls 2nd Encore|Файтинг,Аниме,Инди|245170
+Them's Fightin' Herds|Файтинг,Инди|574980
+Rivals of Aether II|Файтинг,Инди|2217000
+Brawlhalla|Файтинг,Аркада|291550
+MultiVersus|Файтинг,Аркада|1818750
+Super Smash Bros. Ultimate|Файтинг|2496270
+Tekken Tag Tournament 2|Файтинг|0
+Assassin's Creed Syndicate|Экшен,Стелс|368500
+Assassin's Creed III Remastered|Экшен,Приключения|911400
+Assassin's Creed II|Экшен,Приключения|33230
+Assassin's Creed Brotherhood|Экшен,Приключения|48190
+Assassin's Creed Revelations|Экшен,Приключения|201870
+Assassin's Creed Rogue|Экшен,Приключения|311560
+Assassin's Creed Shadows|Экшен,RPG,Открытый мир|3159330
+Prince of Persia: The Lost Crown|Экшен,Метроидвания|2751000
+Prince of Persia: The Sands of Time Remake|Экшен,Приключения|13600
+Rayman 3 HD|Платформер|0
+Beyond Good & Evil: 20th Anniversary Edition|Приключения|2556990
+Child of Light|RPG,Инди,Аниме|256290
+Valiant Hearts: The Great War|Приключения,Инди|260230
+Immortals Fenyx Rising|Экшен,RPG,Открытый мир|2221920
+For Honor|Экшен,Файтинг|304390
+Skull and Bones|Экшен,Открытый мир|2853730
+Roller Champions|Спорт,Аркада|2211280
+The Division|Шутер,RPG|3749720
+Ghost Recon: Future Soldier|Шутер|212630
+Splinter Cell: Chaos Theory|Стелс,Экшен|13570
+Trackmania|Гонки,Аркада|2225070
+Trials Rising|Гонки,Аркада|641080
+Might & Magic: Heroes VII|Стратегия,Пошаговая|321960
+Might & Magic X: Legacy|RPG,Пошаговая|238750
+Anno 2070|Стратегия,Градостроительство|48240
+Settlers 7|Стратегия,Градостроительство|965320
+The Settlers: New Allies|Стратегия,Градостроительство|2750080
+Heroes of Might and Magic III: HD Edition|Стратегия,Пошаговая|297000
+Disciples: Liberation|Стратегия,Пошаговая|1287840
+King's Bounty II|Стратегия,Пошаговая|1135300
+Songs of Conquest|Стратегия,Пошаговая|867210
+Age of Wonders 4|Стратегия,Пошаговая,Фэнтези|1669000
+Age of Wonders: Planetfall|Стратегия,Пошаговая,Фантастика|718850
+Wartales|Стратегия,Пошаговая,RPG|1527950
+Battle Brothers|Стратегия,Пошаговая,RPG|365360
+Expeditions: Rome|Стратегия,Пошаговая,RPG|987840
+Jagged Alliance 3|Стратегия,Пошаговая,Тактика|1084160
+Gears Tactics|Стратегия,Пошаговая,Тактика|1184050
+Mutant Year Zero: Road to Eden|Стратегия,Пошаговая,Тактика|760060
+Shadowrun Returns|RPG,Пошаговая|234650
+Shadowrun: Dragonfall - Director's Cut|RPG,Пошаговая|300550
+Shadowrun: Hong Kong|RPG,Пошаговая|346940
+The Forgotten City|Приключения,Детектив,Инди|874260
+Tacoma|Приключения,Инди|343860
+The Stanley Parable|Приключения,Инди|221910
+Kentucky Route Zero|Приключения,Инди|231200
+Night in the Woods|Приключения,Инди|481510
+Oxenfree|Приключения,Инди|388880
+Oxenfree II: Lost Signals|Приключения,Инди|1574310
+Life is Strange: Before the Storm|Приключения,Визуальная новелла|554620
+The Wolf Among Us|Приключения,Визуальная новелла|250320
+The Walking Dead|Приключения,Визуальная новелла|207610
+The Walking Dead: Season Two|Приключения,Визуальная новелла|261030
+Batman: The Telltale Series|Приключения,Визуальная новелла|498240
+Tales from the Borderlands|Приключения,Визуальная новелла|330830
+Game of Thrones: A Telltale Games Series|Приключения,Визуальная новелла|0
+Sam & Max Save the World|Приключения,Инди|1440440
+Day of the Tentacle Remastered|Приключения,Инди|388210
+Grim Fandango Remastered|Приключения,Инди|316790
+Broken Age|Приключения,Инди|232790
+Thimbleweed Park|Приключения,Инди|569860
+Return to Monkey Island|Приключения,Инди|2060130
+Deponia|Приключения,Инди|214340
+Edna & Harvey: The Breakout|Приключения,Инди|255320
+The Book of Unwritten Tales|Приключения,Инди|215160
+Machinarium|Приключения,Головоломка,Инди|40700
+Botanicula|Приключения,Головоломка,Инди|207690
+Samorost 3|Приключения,Головоломка,Инди|421120
+Creaks|Приключения,Головоломка,Инди|956030
+Happy Game|Хоррор,Головоломка,Инди|1206060
+Chants of Sennaar|Головоломка,Приключения,Инди|1931770
+Tunic|Приключения,Головоломка,Инди|553420
+Animal Well|Метроидвания,Головоломка,Инди|813230
+Lorelei and the Laser Eyes|Головоломка,Детектив,Инди|2008920
+Blue Prince|Головоломка,Инди|1569580
+Cocoon|Головоломка,Приключения,Инди|1497440
+Braid: Anniversary Edition|Платформер,Головоломка,Инди|499180
+Stephen's Sausage Roll|Головоломка,Инди|353540
+Snakebird|Головоломка,Инди|357300
+Recursed|Головоломка,Инди|497780
+Manifold Garden|Головоломка,Инди|473950
+Perspective|Головоломка,Инди|1109410
+Antichamber|Головоломка,Инди|219890
+Q.U.B.E. 2|Головоломка,Инди|359100
+The Turing Test|Головоломка,Фантастика|499520
+Portal: Revolution|Головоломка,Инди|601360
+Portal Stories: Mel|Головоломка,Инди|317400
+Half-Life 2: Episode One|Шутер,Фантастика|323150
+Half-Life 2: Episode Two|Шутер,Фантастика|420
+Entropy: Zero 2|Шутер,Инди|1583720
+Black Mesa: Blue Shift|Шутер,Инди|130
+Sven Co-op|Шутер,Кооператив|225840
+Synergy|Шутер,Кооператив|1989070
+Comecloser|Интим,18+|2443140
+No-good Streamer Mirai-chan|Интим,18+|3591500
+Koikatsu|Интим,18+,Аниме|1073440
+Boob simulator|Интим,18+|4320510
+LoveXlust|Интим,18+|2647060
+Escort simulator|Интим,18+|1347800
+Honey come come come party|Интим,18+,Аниме|2543370
+My escort company|Интим,18+|1759920
+Hypnotic idol|Интим,18+,Аниме|2797310
+Inari|Интим,18+|2639100
+Hypnosis app|Интим,18+|3748230
+NTR idol|Интим,18+,Аниме|4011180
+Nekopara Vol. 1|Интим,18+,Аниме,Визуальная новелла|333600
+Nekopara Vol. 2|Интим,18+,Аниме,Визуальная новелла|420110
+Nekopara Vol. 3|Интим,18+,Аниме,Визуальная новелла|602520
+Nekopara Vol. 4|Интим,18+,Аниме,Визуальная новелла|1406990
+Sakura Spirit|Интим,18+,Аниме,Визуальная новелла|313740
+Sakura Angels|Интим,18+,Аниме,Визуальная новелла|342380
+Sakura Beach|Интим,18+,Аниме,Визуальная новелла|377680
+Sakura Beach 2|Интим,18+,Аниме,Визуальная новелла|407980
+Sakura MMO|Интим,18+,Аниме,Визуальная новелла|935070
+Sakura MMO 2|Интим,18+,Аниме,Визуальная новелла|968950
+Sakura MMO 3|Интим,18+,Аниме,Визуальная новелла|1064130
+Sakura Nova|Интим,18+,Аниме,Визуальная новелла|539670
+Sakura Dungeon|Интим,18+,Аниме,Визуальная новелла,RPG|407330
+Sakura Swim Club|Интим,18+,Аниме,Визуальная новелла|402180
+Sakura Succubus|Интим,18+,Аниме,Визуальная новелла|1202310
+Sakura Succubus 2|Интим,18+,Аниме,Визуальная новелла|1326000
+Sakura Succubus 3|Интим,18+,Аниме,Визуальная новелла|1406020
+Sakura Fox Adventure|Интим,18+,Аниме,Визуальная новелла|1157640
+Sakura Knight|Интим,18+,Аниме,Визуальная новелла|1209330
+Sakura Knight 2|Интим,18+,Аниме,Визуальная новелла|1296260
+HuniePop|Интим,18+,Пазл|339800
+HuniePop 2: Double Date|Интим,18+,Пазл|930210
+House Party|Интим,18+,Симулятор свиданий|611790
+Mirror|Интим,18+,Пазл|644560
+Mirror 2: Project X|Интим,18+,Пазл|1832640
+CUSTOM ORDER MAID 3D2 It's a Night Magic|Интим,18+,Аниме|1097580
+Super Naughty Maid|Интим,18+,Аниме|1083650
+Super Naughty Maid 2|Интим,18+,Аниме|1097880
+Love and Sex: Second Base|Интим,18+,Симулятор свиданий|1264710
+My Cute Roommate|Интим,18+,Симулятор свиданий|1276610
+My Cute Roommate 2|Интим,18+,Симулятор свиданий|3723310
+Summer Memories|Интим,18+,Симулятор свиданий|1227890
+Winter Memories|Интим,18+,Симулятор свиданий|2495450
+Third Crisis|Интим,18+,RPG|1260820
+Karryn's Prison|Интим,18+,RPG|1619750
+Lust from Beyond|Интим,18+,Экшен|1035120
+Succubus|Интим,18+,Экшен|985830
+Hentai Girl|Интим,18+,Аниме,Пазл|878750
+Hentai Girl Hime|Интим,18+,Аниме|963690
+Hentai Senpai|Интим,18+,Аниме|5379470
+Pretty Neko|Интим,18+,Аниме|1212620
+Hentai Mosaique Neko Waifus|Интим,18+,Аниме,Пазл|1192640
+Hentai vs. Evil|Интим,18+,Экшен|1408260
+Naughty List|Интим,18+|3340940
+Secret Pie|Интим,18+|3088120
+Lovely Heroines|Интим,18+,Аниме|1170290
+Tropical Liquor|Интим,18+,Аниме|687920
+Neko-Nin exHeart|Интим,18+,Аниме,Визуальная новелла|407310
+Neko-Nin exHeart 2|Интим,18+,Аниме,Визуальная новелла|828580
+LoveKami -Divinity Stage-|Интим,18+,Аниме,Визуальная новелла|547340
+Gal*Gun 2|Интим,18+,Аниме,Экшен|851890
+Onechanbara Z2: Chaos|Интим,18+,Аниме,Экшен|446390
+Valkyrie Drive -Bhikkhuni-|Интим,18+,Аниме,Экшен|550080
+Senran Kagura Peach Beach Splash|Интим,18+,Аниме,Экшен|696170
+Senran Kagura Estival Versus|Интим,18+,Аниме,Экшен|502800
+F1 2016|Гонки,Спорт|391040
+Project Exhibitionist|Интим,18+,Визуальная новелла,Симулятор свиданий|4688700
+SQUIRT GAME|Интим,18+,Визуальная новелла,Симулятор свиданий|5038160
+Warrior of Lust|Интим,18+,RPG|4032770
+Sex, Secrets & Used Tech|Интим,18+,Визуальная новелла,Симулятор свиданий|3576350
+The Married Woman Nextdoor|Интим,18+,Визуальная новелла,Симулятор свиданий|4090250
+AV Director Life!|Интим,18+,Симулятор|3181220
+XXX Pussy House|Интим,18+,Визуальная новелла,Симулятор свиданий|3959100
+My Sexy Neighbour 2|Интим,18+,Визуальная новелла,Симулятор свиданий|3684710
+SEXXX GIRLS|Интим,18+,Симулятор|3432540
+AV Sex Manager|Интим,18+,Симулятор|4142500
+Honey Select 2 Libido|Интим,18+,Симулятор|1631080
+Lifeguard Holic|Интим,18+,Симулятор|4090260
+WebCam: Behind The Screen|Интим,18+,Симулятор,Вебкам|4341260
+Webcam Sex|Интим,18+,Симулятор,Вебкам|2258010
+Webcam Girlfriends|Интим,18+,Симулятор,Вебкам|4137170
+WEBCAM LOVE|Интим,18+,Симулятор,Вебкам|3103380
+Webcam Studio|Интим,18+,Симулятор,Вебкам|3807640
+webcam strained|Интим,18+,Казуальная,Вебкам|4920190
+CamGirl Simulator|Интим,18+,Симулятор,Вебкам|3046700
+Sex Simulator - CamGirl Audition|Интим,18+,Симулятор,Вебкам|2548010
+Sex Simulator - CamGirl Audition 2|Интим,18+,Симулятор,Вебкам|2573240
+CamGirls: Sophie X Rias|Интим,18+,Визуальная новелла,Вебкам|1398660
+Adult Puzzles - CamGirls|Интим,18+,Казуальная,Вебкам,Пазл|1780780
+My Sexy Neighbour 3|Интим,18+,Визуальная новелла,Симулятор свиданий|5363580
+Horny Gnomes|Интим,18+,Симулятор свиданий|5173980
+Her Sister Between Us|Интим,18+,Визуальная новелла,Симулятор свиданий|5180070
+How to Train Your Spirit: The Exorcism of a Busty Ghost|Интим,18+,Визуальная новелла,Аниме|4327690
+Fuck Everything|Интим,18+,Симулятор свиданий,Аниме|5307180
+SEXOPHOBIA|Интим,18+,Симулятор свиданий,Аниме|4657570
+Your Drunken Girl|Интим,18+,Симулятор свиданий|4605230
+Roomies with a Naughty Comic Artist|Интим,18+,Казуальная,Аниме,Визуальная новелла|3561090
+С твоей коллегой|Интим,18+,Казуальная,Симулятор свиданий|4564320
+BunnyGalSanta-バニーギャルサンタ-|Интим,18+,Симулятор,Аниме|5046600
+Sugar Phone|Интим,18+,Казуальная,Симулятор свиданий|3894270
+Goth Phone|Интим,18+,Казуальная,Приключения,Симулятор свиданий|3949500
+I Opened an Idle Bar So I Can GOON to HOT GIRLS|Интим,18+,Казуальная,Симулятор,Аниме|4366900
+Rebirth Pub|Интим,18+,Симулятор,Приключения,RPG,Аниме|3236900
+Kameko: Cosplay Love Story|Интим,18+,Казуальная,Симулятор,Аниме|4135050
+Mile High Club|Интим,18+,Симулятор,Приключения|5343650
+Let Me Cook with Your Wife！|Интим,18+,Казуальная,RPG,Аниме|5553320
+Summer Blue|Интим,18+,Казуальная,RPG,Симулятор,Аниме|5251890
+MILF Management: An Apartment Full of Married Women|Интим,18+,Казуальная,RPG,Симулятор,Визуальная новелла|5374400
+Dusk Pub|Интим,18+,Казуальная,RPG,Симулятор,Аниме|3220830
+Handyman Fantasy|Интим,18+,Казуальная,RPG,Симулятор,Аниме|2690010
+V-LOVER!|Интим,18+,Казуальная,RPG,Симулятор,Аниме|3044740
+Idol Hands 2|Интим,18+,Казуальная,RPG,Симулятор,Аниме|2053940
+NTRaholic SS|Интим,18+,Казуальная,Симулятор,Аниме|3412290
+MMA Life Simulator|Интим,18+,Экшен,Приключения,RPG,Симулятор,Спорт|2655080
+Quickie: A Love Hotel Story|Интим,18+,Симулятор,Аниме|1517850
+The Censor DX Edition|Интим,18+,Казуальная,Симулятор,Аниме|2755480
+Mirai's Midnight Stream|Интим,18+,Симулятор,Аниме|3241760
+Rise of a Porn Star|Интим,18+,Казуальная,Симулятор|3174920
+Roxanne|Интим,18+,Приключения,RPG,Симулятор,Аниме|3552790
+Moeka: Exposure's Temptation|Интим,18+,RPG,Симулятор,Аниме|4424750
+Seleka-san who Exposes unnoticed with Naked Coat|Интим,18+,Экшен,Приключения,Симулятор,Аниме|2784180
+Academy Love Saga: Tennis Angels|Интим,18+,Казуальная,RPG,Симулятор,Спорт,Аниме|3099630
+Academy Love Saga: Tennis Angels EX|Интим,18+,RPG,Симулятор,Спорт,Аниме|3099640
+Shattered Minds|Интим,18+,Приключения,Казуальная,Визуальная новелла|2713690
+Dirty Mop|Интим,18+,Приключения,Казуальная,Аниме|5166340
+Office Sluts|Интим,18+,Приключения,Казуальная,Аниме|4334960
+Village Slut Transformation — Season 1|Интим,18+,Приключения,Казуальная,Аниме|2940010
+PUBPET SS|Интим,18+,Казуальная,Симулятор,Аниме|4107690
+Peeping Office Worker|Интим,18+,Симулятор,Аниме|3651540
+The Wife Next Door|Интим,18+,Казуальная,RPG,Симулятор,Симулятор свиданий|2710480
+The Isle|Экшен,Приключения,Инди,Симулятор|376210
+Sex Hotel Simulator|Интим,18+,Симулятор,Казуальная|2450130
+Love Shop Simulator|Интим,18+,Симулятор,Казуальная|3426440
+Symphony of the Serpent|Интим,18+,RPG,Приключения,Казуальная,Инди|4436160
+Peeping Dorm Manager|Интим,18+,Симулятор,Аниме,RPG|2273420
+Because I Love Her|Интим,18+,RPG,Казуальная,Симулятор свиданий|2304170
+Love Mansion|Интим,18+,Казуальная,Симулятор свиданий|3207780
+Love n Life: Lucky Teacher|Интим,18+,Симулятор,Симулятор свиданий,RPG|2445340

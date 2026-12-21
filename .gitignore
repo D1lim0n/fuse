@@ -1,0 +1,14 @@
+# Сборка и служебные файлы
+/src-tauri/target/
+/src-tauri/gen/
+node_modules/
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Локальные данные и скриншоты проверок
+/data/
+/shots/
+/shot*.png
+/verify*.mjs
